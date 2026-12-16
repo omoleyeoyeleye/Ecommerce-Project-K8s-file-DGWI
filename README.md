@@ -1,3 +1,4 @@
+# Personalized by Omoleye Cohort 7, POD 4
 # Astronomy Shop on EKS
 
 Kubernetes manifests for running the ecommerce-final-project microservices on the
