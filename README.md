@@ -1,5 +1,6 @@
 # Personalized by Omoleye Cohort 7, POD 4
 Learning Git - Day 2 I can do this alone!
+I am building confidence one push at a time
 # Astronomy Shop on EKS
 
 Kubernetes manifests for running the ecommerce-final-project microservices on the
